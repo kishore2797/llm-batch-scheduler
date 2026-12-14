@@ -19,7 +19,7 @@ jobs:
           node-version: "24"
 
       - name: Run test suite
-        run: node --test tests/*.test.mjs
+        run: node --test test/*.test.mjs
 
       - name: Run CLI demo smoke check
         run: node src/cli.mjs demo

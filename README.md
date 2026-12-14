@@ -102,7 +102,7 @@ scheduler.shutdown();
 ```bash
 npm test
 # or
-node --test tests/*.test.mjs
+node --test test/*.test.mjs
 ```
 
 ## License
