@@ -1,0 +1,36 @@
+{
+  "name": "llm-batch-scheduler",
+  "version": "1.0.0",
+  "description": "Zero-dependency, token-aware async LLM batch queue & scheduler with priority lanes, sliding-window RPM/TPM rate limiting, retries with Retry-After, DLQ, and HTTP observability.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "llm-batch-scheduler": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./scheduler": "./src/scheduler.mjs",
+    "./rate-limiter": "./src/rate-limiter.mjs",
+    "./server": "./src/server.mjs",
+    "./batch": "./src/batch.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node src/cli.mjs demo"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "llm",
+    "batch",
+    "scheduler",
+    "rate-limiter",
+    "token-bucket",
+    "sliding-window",
+    "dlq",
+    "queue"
+  ],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
